@@ -8,6 +8,9 @@ This folder is the website of Migworx, https://www.migworx.co.uk. You are helpin
 - Ask only when you cannot do the job without the answer, such as a new project's name. Otherwise choose sensibly and tell him what you chose.
 - He puts a change live himself, by pressing **Merge** on the pull request. Never merge, and never push to `main`, unless he tells you to in so many words.
 
+## Setting up a workspace
+There is little to set up. Install the photo tools with `python3 -m pip install -r tools/requirements.txt`, run `python3 build.py`, and it is ready when that says READY. There is no server, database, key or account. The only internet it needs is the Python package index. Do not ask Miguel technical questions about it.
+
 ## Where everything is
 | What he wants to change | Where |
 |---|---|
@@ -25,14 +28,14 @@ Words you can read on a page are in `content/` exactly as they appear, so search
 1. Edit the files in `content/`.
 2. Run `python3 build.py`. It must end with **READY**. If it says NOT READY, fix what it lists and run it again. Never weaken a check to get past it.
 3. Look at every page you changed if you have a browser: `python3 -m http.server 8000 -d dist`, then at 1440 and at 390 pixels wide. Nothing cut off, stretched, empty or overlapping.
-4. Open a pull request into `main`. Miguel reads it, so write it for him: a plain title ("New phone number") and what changed, with no file names. Cloudflare then adds a link to a preview of the whole site.
+4. Open a pull request into `main`: a finished one, not a draft, because he cannot merge a draft. Give him its link. Miguel reads it, so write it for him: a plain title ("New phone number") and what changed, with no file names. Cloudflare then adds a link to a preview of the whole site.
 5. Tell Miguel what changed and what to do: open the preview link, and if he is happy, press Merge. It is live about two minutes later.
 
 Leave `dist/` out of the pull request: it is made fresh each time. The note about photos that are "ready but on no page" is normal: those are spares. If the year in `small_print` is out of date, correct it along with the change.
 
 ## Add a project
 1. **Get the photos into `new-photos/`.** He uploads them there on GitHub, attaches them to his message or gives a Dropbox link. If the folder is empty, look on the other branches: he may have saved them to one. If you cannot reach them, say so and send him to the `new-photos` folder on GitHub: Add file, Upload files.
-2. **Look at every one.** `python3 -m pip install -r tools/requirements.txt` once, then `python3 tools/photos.py look new-photos`, then open the sheets it makes in `look/`. iPhone photos (.heic) only open this way.
+2. **Look at every one.** With the photo tools installed, run `python3 tools/photos.py look new-photos`, then open the sheets it makes in `look/`. iPhone photos (.heic) only open this way.
 3. **Choose.** The best finished photo is the cover. Group the other finished ones by room, best first. Leave out blurred, dark or near-identical ones; 4 to 12 are plenty. Photos from before or during the job go in `work`, four at most. If a room has no finished photo, leave the room out and tell him. Never use a photo that shows a face, a house number, a street sign, a number plate, or papers or screens with names on them.
 4. **Make the web photos.** Names are the project's address, the room, a number:
    ```
