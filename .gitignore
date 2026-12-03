@@ -1,0 +1,7 @@
+# made by build.py and tools/photos.py, never saved here
+dist/
+look/
+__pycache__/
+.venv/
+venv/
+.DS_Store

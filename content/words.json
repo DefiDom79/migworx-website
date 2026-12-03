@@ -1,0 +1,151 @@
+{
+  "home": {
+    "browser_title": "Migworx — Building Spaces with Precision",
+    "google_description": "Design, construction and refurbishment in Surrey and London — kitchens, bathrooms, garden rooms and complete refurbishments, by one team.",
+    "headline": "Building Spaces<br>with Precision",
+    "intro": "Design, construction and refurbishment across Surrey and London — one team, from the first drawing to the final finish.",
+    "card_label": "Services",
+    "card_headline": "One team. Every trade.<br>Start to finish.",
+    "card_text": "We coordinate every stage, every trade and every detail, so you deal with one experienced team throughout.",
+    "slideshow": [
+      {"photo": "slide-glebe", "name": "Glebe", "shows": "a vaulted living room with teal built-in shelving, a window seat and a fireplace"},
+      {"photo": "slide-york", "name": "York", "shows": "an open living space with a fitted media wall and full-height glazing"},
+      {"photo": "slide-basingfield", "name": "Basingfield", "shows": "a bedroom with panelled wallpaper and a deep-toned ceiling"},
+      {"photo": "slide-harefield", "name": "Harefield", "shows": "open-plan living and dining with fitted shelving and cabinetry"},
+      {"photo": "slide-twynersh", "name": "Twynersh", "shows": "a loft lounge with fitted shelving under the eaves"}
+    ],
+    "projects_heading": "Projects",
+    "projects": [
+      {"project": "torrington", "shows": "a kitchen with deep green cabinetry, an island, brass pendant lights and a striped tiled splashback"},
+      {"project": "riversdale", "shows": "a bathroom with a green-tiled walk-in shower, pink wall tiles and a wooden vanity"},
+      {"project": "brighton-road", "shows": "a garden pergola with rendered seating, slatted timber screens and wall lights at dusk"}
+    ],
+    "about_heading": "About Migworx",
+    "about": [
+      "Migworx is a design and build company with more than 20 years of experience in the trade and four years as an independent firm. We work on homes and commercial spaces, managing every project from concept to completion.",
+      "Our approach is simple: quality workmanship, attention to detail and clear communication. We take the time to understand how you live, then design and build spaces that are practical, beautifully finished and made to last."
+    ]
+  },
+
+  "projects": {
+    "browser_title": "Projects — Migworx",
+    "google_description": "Recent projects across Surrey and London: kitchens, bathrooms, living spaces, bedrooms and gardens, by one team from first drawing to final finish.",
+    "headline": "Built on Experience. <br>Driven by Detail.",
+    "intro": "A selection of recent work across Surrey and London — kitchens, bathrooms, living spaces, bedrooms and gardens, each one managed by the same team from the first drawing to the final finish.",
+    "big_project": {"project": "glebe", "shows": "a vaulted living room with teal built-in shelving, a window seat and a fireplace"}
+  },
+
+  "services": {
+    "browser_title": "Services — Migworx",
+    "google_description": "Construction, refurbishment, electrical, garden rooms, kitchens and bathrooms, and design — one team for every part of the build, across Surrey and London.",
+    "headline": "One team for every part of the build",
+    "intro": "From a single room to a whole house, we design, build and finish every part of your project — so you deal with one experienced team throughout.",
+    "services": [
+      {
+        "name": "Construction",
+        "address": "construction",
+        "photo": "svc-construction",
+        "shows": "Harefield: family room",
+        "line": "Structural work and building alterations, from strip-out and site clearance to the full fit-out.",
+        "text": "A fully managed service for transforming homes and commercial spaces, from the first concept to the final clean-up. Backed by more than 20 years in the trade, we bring expert knowledge, skilled craftsmanship and a commitment to quality to every project.",
+        "list": ["Design and planning", "Demolition and strip-out", "Waste removal and site clearance", "Structural work and building alterations", "Full fit-outs"]
+      },
+      {
+        "name": "Refurbishment",
+        "address": "refurbishment",
+        "photo": "svc-refurbishment",
+        "shows": "Station Road: living area",
+        "line": "Complete property refurbishments and bespoke interiors, finished with care and built to last.",
+        "text": "Whether it is a full property refurbishment, an office renovation or a new layout, we manage every stage with precision and care — on time, within budget and to the highest standard.",
+        "list": ["Complete property refurbishments", "Flooring", "Ceiling systems", "Plastering and drywall", "Painting and decorating", "Final detailing and professional cleaning"]
+      },
+      {
+        "name": "Electrical",
+        "address": "electrical",
+        "photo": "svc-electrical",
+        "shows": "Twynersh: loft conversion",
+        "line": "Lighting, power and appliance installation, planned in with the design.",
+        "text": "Lighting, power and appliances are planned in with the design and fitted by the same team, so nothing is an afterthought.",
+        "list": ["Lighting design and installation", "Power and sockets", "Appliance installation", "Outdoor lighting and electrical installation", "Garden room heating, lighting and connectivity"]
+      },
+      {
+        "name": "Garden Rooms",
+        "address": "garden-rooms",
+        "photo": "svc-garden-rooms",
+        "shows": "Brighton Road: garden",
+        "line": "Bespoke garden rooms, landscaping and outdoor living, from groundworks to lighting.",
+        "text": "Beautifully designed outdoor spaces that extend the way you live beyond the walls of your home. From complete garden transformations to bespoke garden rooms, we combine thoughtful design, quality materials and skilled craftsmanship to deliver spaces that are practical and built to last.",
+        "list": ["Complete garden design and landscaping", "Bespoke garden rooms and home offices", "Outdoor entertaining and living spaces", "Patios, paving and porcelain tiling", "Decking and raised areas", "Fencing, screening and boundaries", "Lawns, planting and garden features", "Outdoor lighting and electrical installation", "Groundworks and drainage", "Bespoke seating, planters and storage", "Garden room heating, lighting and connectivity", "Full project management"]
+      },
+      {
+        "name": "Kitchens & Bathrooms",
+        "address": "kitchens-bathrooms",
+        "photo": "svc-kitchens-bathrooms",
+        "shows": "Torrington: kitchen & dining",
+        "line": "Fully managed design and installation: plumbing, electrics, tiling, fitting and the finishing touches.",
+        "text": "A fully managed kitchen and bathroom service, expertly delivered from start to finish. From the first design consultation to the final installation, we take care of everything — a smooth, hassle-free experience and a finish that not only looks great but lasts.",
+        "list": ["Full design and planning", "Plumbing and pipework", "Electrical work, including lighting and appliances", "Tiling and flooring", "Fixtures and fittings", "Finishing touches and clean-up"]
+      },
+      {
+        "name": "Design",
+        "address": "design",
+        "photo": "svc-design",
+        "shows": "Huntingfield: lounge",
+        "line": "Layouts, finishes and lighting worked out with you before the build begins.",
+        "text": "Whether you are redesigning a single room or transforming your whole home, we take the time to understand your lifestyle, taste and needs.",
+        "list": ["Interior design and spatial planning", "Kitchen, bathroom and bedroom design", "Bespoke storage and furniture layouts", "Colour schemes, finishes and materials", "Lighting and electrical planning", "3D visualisations and mood boards", "Project coordination and design management", "New layouts and space creation"]
+      }
+    ],
+    "steps_heading": "How a project runs",
+    "steps": [
+      {"name": "Consultation", "text": "We meet, listen and look at the space together."},
+      {"name": "Design", "text": "Layouts, finishes and a clear plan, agreed before work starts."},
+      {"name": "Build", "text": "One team and every trade, coordinated day to day."},
+      {"name": "Finish", "text": "Snagging, clean-up and handover of a space made to last."}
+    ]
+  },
+
+  "about": {
+    "browser_title": "About Migworx",
+    "google_description": "A design and build company with more than 20 years in the trade — quality workmanship, attention to detail and clear communication, from concept to completion.",
+    "headline": "Experience You Can Trust. <br>Quality You Can See.",
+    "intro": "Migworx is a design and build company with more than 20 years of experience in the trade and four years as an independent firm.",
+    "values": [
+      {"name": "Quality workmanship", "text": "Skilled trades, the right materials and a finish that lasts."},
+      {"name": "Attention to detail", "text": "Every line, edge and junction considered before it is built."},
+      {"name": "Clear communication", "text": "One point of contact, straight answers and no surprises."}
+    ],
+    "heading": "About Migworx",
+    "paragraphs": [
+      "We provide a complete design, build and installation service, managing each project from the first idea to the final finish. From bespoke home transformations to larger commercial projects, one experienced team coordinates every stage, so you have a single, trusted point of contact throughout.",
+      "We take the time to understand how you live and what you need, then design and build spaces that are practical, beautifully finished and made to last.",
+      "Whatever the scale of the project, our aim is simple: an exceptional space and a seamless experience from concept to completion."
+    ],
+    "photo": "about-band",
+    "shows": "Herbert: bedroom"
+  },
+
+  "contact": {
+    "browser_title": "Contact Migworx",
+    "google_description": "Start a project with Migworx — call, email or send an enquiry. Surrey and London.",
+    "headline": "Start a project",
+    "intro": "Tell us about your space and what you have in mind — we will get back to you as soon as we can.",
+    "form_text": "Whether you are ready to start, have a question about a service or want to talk through an idea, we are here to help. Good communication is the first step to a successful project.",
+    "project_types": ["Construction", "Refurbishment", "Electrical", "Garden room or landscaping", "Kitchen or bathroom", "Design", "Something else"]
+  },
+
+  "page_not_found": {
+    "browser_title": "Page not found — Migworx",
+    "google_description": "This page has moved or no longer exists.",
+    "headline": "Page not found",
+    "intro": "This page has moved or no longer exists."
+  },
+
+  "foot_of_every_page": {
+    "motto": "Thoughtfully designed.<br>Expertly built.<br>Made to last.",
+    "heading": "Start a project",
+    "text": "Tell us about your space and what you have in mind — we will get back to you as soon as we can.",
+    "button": "Send an enquiry",
+    "small_print": "© 2026 Migworx · Building Spaces with Precision"
+  }
+}

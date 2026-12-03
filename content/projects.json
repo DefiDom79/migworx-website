@@ -1,0 +1,208 @@
+[
+  {
+    "name": "New Malden",
+    "address": "new-malden",
+    "line": "Bathroom with star-patterned tiles, a stained-glass panel and a navy vanity.",
+    "rooms": [
+      {"room": "Bathroom", "photos": ["new-malden-bathroom-2", "new-malden-bathroom-3", "new-malden-bathroom-4", "new-malden-bathroom-5"]},
+      {"room": "Bedroom", "photos": ["new-malden-bedroom-1", "new-malden-bedroom-2", "new-malden-bedroom-3"]},
+      {"room": "Staircase", "photos": ["new-malden-staircase-1", "new-malden-staircase-2"]}
+    ],
+    "work": [
+      {"photo": "new-malden-work-1", "label": "In progress", "room": "Bathroom"},
+      {"photo": "new-malden-work-2", "label": "In progress", "room": "Bathroom"},
+      {"photo": "new-malden-work-3", "label": "In progress", "room": "Bathroom"},
+      {"photo": "new-malden-work-4", "label": "In progress", "room": "Bathroom"}
+    ]
+  },
+  {
+    "name": "Surrey Row",
+    "address": "surrey-row",
+    "line": "Kitchen with green herringbone tiles and white gloss units.",
+    "rooms": [
+      {"room": "Kitchen", "photos": ["surrey-row-kitchen-2", "surrey-row-kitchen-3", "surrey-row-kitchen-4", "surrey-row-kitchen-5"]}
+    ],
+    "work": [
+      {"photo": "surrey-row-work-1", "label": "Before", "room": "Kitchen"},
+      {"photo": "surrey-row-work-2", "label": "In progress", "room": "Kitchen"},
+      {"photo": "surrey-row-work-3", "label": "In progress", "room": "Kitchen"},
+      {"photo": "surrey-row-work-4", "label": "In progress", "room": "Kitchen"}
+    ]
+  },
+  {
+    "name": "York",
+    "address": "york",
+    "line": "Open living space with a fitted media wall and full-height glazing.",
+    "rooms": [
+      {"room": "Living Room", "photos": ["york-living-room-2", "york-living-room-3"]},
+      {"room": "Office", "photos": ["york-office-1", "york-office-2", "york-office-3"]}
+    ],
+    "work": [
+      {"photo": "york-work-1", "label": "In progress", "room": "Living Room"},
+      {"photo": "york-work-2", "label": "In progress", "room": "Living Room"}
+    ]
+  },
+  {
+    "name": "Riversdale",
+    "address": "riversdale",
+    "line": "Bathroom with a green-tiled walk-in shower and a wooden vanity.",
+    "rooms": [
+      {"room": "Bathroom", "photos": ["riversdale-bathroom-2", "riversdale-bathroom-3"]}
+    ],
+    "work": [
+      {"photo": "riversdale-work-1", "label": "Before", "room": "Bathroom"},
+      {"photo": "riversdale-work-2", "label": "In progress", "room": "Bathroom"},
+      {"photo": "riversdale-work-3", "label": "In progress", "room": "Bathroom"}
+    ]
+  },
+  {
+    "name": "Lower Green",
+    "address": "lower-green",
+    "line": "Children's room with built-in bunk beds and storage.",
+    "rooms": [
+      {"room": "Bedroom", "photos": ["lower-green-bedroom-2", "lower-green-bedroom-3"]},
+      {"room": "Music Room", "photos": ["lower-green-music-room-1", "lower-green-music-room-2", "lower-green-music-room-3"]},
+      {"room": "Foyer", "photos": ["lower-green-foyer-1"]}
+    ],
+    "work": [
+      {"photo": "lower-green-work-1", "label": "In progress", "room": "Bedroom"},
+      {"photo": "lower-green-work-2", "label": "In progress", "room": "Foyer"}
+    ]
+  },
+  {
+    "name": "Harefield",
+    "address": "harefield",
+    "line": "Open-plan living and dining with fitted shelving and cabinetry.",
+    "rooms": [
+      {"room": "Living Space", "photos": ["harefield-living-space-2", "harefield-living-space-3", "harefield-living-space-4"]},
+      {"room": "Family Room", "photos": ["harefield-family-room-1", "harefield-family-room-2", "harefield-family-room-3"]}
+    ],
+    "work": [
+      {"photo": "harefield-work-1", "label": "In progress", "room": "Living Space"},
+      {"photo": "harefield-work-2", "label": "In progress", "room": "Family Room"}
+    ]
+  },
+  {
+    "name": "Torrington",
+    "address": "torrington",
+    "line": "Kitchen with an island, brass fittings and a tiled splashback.",
+    "rooms": [
+      {"room": "Kitchen & Dining", "photos": ["torrington-kitchen-dining-2", "torrington-kitchen-dining-3", "torrington-kitchen-dining-4", "torrington-kitchen-dining-5"]},
+      {"room": "Bathroom", "photos": ["torrington-bathroom-1", "torrington-bathroom-2"]}
+    ],
+    "work": [
+      {"photo": "torrington-work-1", "label": "In progress", "room": "Kitchen & Dining"},
+      {"photo": "torrington-work-2", "label": "In progress", "room": "Kitchen & Dining"}
+    ]
+  },
+  {
+    "name": "Glebe",
+    "address": "glebe",
+    "line": "Vaulted living room with built-in shelving, a window seat and a fireplace.",
+    "rooms": [
+      {"room": "Living Area", "photos": ["glebe-living-area-2"]},
+      {"room": "Bedroom 1", "photos": ["glebe-bedroom-1-1", "glebe-bedroom-1-2"]},
+      {"room": "Bedroom 2", "photos": ["glebe-bedroom-2-1"]},
+      {"room": "Gym", "photos": ["glebe-gym-1"]},
+      {"room": "Foyer", "photos": ["glebe-foyer-1", "glebe-foyer-2"]},
+      {"room": "WC", "photos": ["glebe-wc-1"]}
+    ],
+    "work": [
+      {"photo": "glebe-work-1", "label": "In progress", "room": "Living Area"},
+      {"photo": "glebe-work-2", "label": "In progress", "room": "Bedroom 1"},
+      {"photo": "glebe-work-3", "label": "In progress", "room": "Foyer"}
+    ]
+  },
+  {
+    "name": "Basingfield",
+    "address": "basingfield",
+    "line": "Bedroom with panelled wallpaper and a deep-toned ceiling.",
+    "rooms": [
+      {"room": "Bedroom", "photos": ["basingfield-bedroom-2", "basingfield-bedroom-3", "basingfield-bedroom-4"]},
+      {"room": "Foyer", "photos": ["basingfield-foyer-1", "basingfield-foyer-2"]}
+    ],
+    "work": [
+      {"photo": "basingfield-work-1", "label": "In progress", "room": "Foyer"},
+      {"photo": "basingfield-work-2", "label": "In progress", "room": "Foyer"}
+    ]
+  },
+  {
+    "name": "Twynersh",
+    "address": "twynersh",
+    "line": "Loft lounge with fitted shelving under the eaves.",
+    "rooms": [
+      {"room": "Loft Conversion", "photos": ["twynersh-loft-conversion-2", "twynersh-loft-conversion-3", "twynersh-loft-conversion-4"]},
+      {"room": "Bedroom", "photos": ["twynersh-bedroom-1", "twynersh-bedroom-2"]}
+    ],
+    "work": [
+      {"photo": "twynersh-work-1", "label": "Before", "room": "Bedroom"}
+    ]
+  },
+  {
+    "name": "Brighton Road",
+    "address": "brighton-road",
+    "line": "Garden pergola with rendered seating, timber screens and lighting.",
+    "rooms": [
+      {"room": "Garden", "photos": ["brighton-road-garden-1"]},
+      {"room": "Staircase", "photos": ["brighton-road-staircase-1", "brighton-road-staircase-2"]},
+      {"room": "Living Room", "photos": ["brighton-road-living-room-1", "brighton-road-living-room-2", "brighton-road-living-room-3"]}
+    ],
+    "work": [
+      {"photo": "brighton-road-work-1", "label": "Before", "room": "Staircase"},
+      {"photo": "brighton-road-work-2", "label": "Before", "room": "Living Room"},
+      {"photo": "brighton-road-work-3", "label": "In progress", "room": "Staircase"},
+      {"photo": "brighton-road-work-4", "label": "In progress", "room": "Living Room"}
+    ]
+  },
+  {
+    "name": "Station Road",
+    "address": "station-road",
+    "line": "Sitting room with panelled walls and tailored curtains.",
+    "rooms": [
+      {"room": "Living Area", "photos": ["station-road-living-area-2", "station-road-living-area-3", "station-road-living-area-4"]},
+      {"room": "Bathroom", "photos": ["station-road-bathroom-1", "station-road-bathroom-2"]},
+      {"room": "Bedroom", "photos": ["station-road-bedroom-1"]}
+    ],
+    "work": [
+      {"photo": "station-road-work-1", "label": "In progress", "room": "Living Area"},
+      {"photo": "station-road-work-2", "label": "In progress", "room": "Bathroom"}
+    ]
+  },
+  {
+    "name": "Kings Keep",
+    "address": "kings-keep",
+    "line": "Living room with built-in seating and woven pendant lights.",
+    "rooms": [
+      {"room": "Bedroom", "photos": ["kings-keep-bedroom-1", "kings-keep-bedroom-2"]},
+      {"room": "Lounge", "photos": ["kings-keep-lounge-2", "kings-keep-lounge-3"]}
+    ],
+    "work": [
+      {"photo": "kings-keep-work-1", "label": "Before", "room": "Lounge"},
+      {"photo": "kings-keep-work-2", "label": "Before", "room": "Bedroom"}
+    ]
+  },
+  {
+    "name": "Herbert",
+    "address": "herbert",
+    "line": "Bedroom with a feature wallpaper wall and a painted balustrade.",
+    "rooms": [
+      {"room": "Bedroom", "photos": ["herbert-bedroom-2", "herbert-bedroom-3", "herbert-bedroom-4", "herbert-bedroom-5"]},
+      {"room": "Dining Room", "photos": ["herbert-dining-room-1", "herbert-dining-room-2"]}
+    ],
+    "work": []
+  },
+  {
+    "name": "Huntingfield",
+    "address": "huntingfield",
+    "line": "Painted alcove with open shelving and a drinks display.",
+    "rooms": [
+      {"room": "Bedroom", "photos": ["huntingfield-bedroom-1", "huntingfield-bedroom-2"]},
+      {"room": "Lounge", "photos": ["huntingfield-lounge-2", "huntingfield-lounge-3"]},
+      {"room": "Bathroom", "photos": ["huntingfield-bathroom-1", "huntingfield-bathroom-2", "huntingfield-bathroom-3"]}
+    ],
+    "work": [
+      {"photo": "huntingfield-work-1", "label": "In progress", "room": "Lounge"},
+      {"photo": "huntingfield-work-2", "label": "In progress", "room": "Bathroom"}
+    ]
+  }
+]

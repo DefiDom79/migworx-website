@@ -1,0 +1,4 @@
+# Cloudflare reads this. dist/, which build.py makes, is the finished website; nothing else in this folder is ever published.
+name = "migworx"
+pages_build_output_dir = "./dist"
+compatibility_date = "2026-01-01"

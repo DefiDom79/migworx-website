@@ -1,0 +1,19 @@
+# Addresses from the old website, and where each one now goes. Old links and Google results keep working because of this list.
+# One line each: the old address, a space, the new address.
+/home /
+/appointments /contact/
+/services-store /services/
+/portfolio-1 /projects/
+/portfolio-1/brighton-road /projects/brighton-road/
+/portfolio-1/project-two-ky966-wxfzk-69cmz-kbap4-yl9a2-y6ktc-565fx-aeyl3-dwxbg-a4sxy /projects/herbert/
+/portfolio-1/project-two-ky966-wxfzk-69cmz-kbap4-yl9a2-y6ktc-565fx-aeyl3-dwxbg-a7m4s /projects/huntingfield/
+/portfolio-1/project-two-ky966-wxfzk-69cmz-kbap4-yl9a2-y6ktc-565fx-aeyl3-dwxbg-c2cy3-366rc /projects/basingfield/
+/portfolio-1/project-two-ky966-wxfzk-69cmz-kbap4-yl9a2-y6ktc-565fx-aeyl3-dwxbg-c2cy3-8mntp /projects/york/
+/portfolio-1/project-two-ky966-wxfzk-69cmz-kbap4-yl9a2-y6ktc-565fx-aeyl3-dwxbg-c2cy3-bdh9z /projects/harefield/
+/portfolio-1/project-two-ky966-wxfzk-69cmz-kbap4-yl9a2-y6ktc-565fx-aeyl3-dwxbg-c2cy3-d5rwg /projects/torrington/
+/portfolio-1/project-two-ky966-wxfzk-69cmz-kbap4-yl9a2-y6ktc-565fx-aeyl3-dwxbg-c2cy3-r9plh /projects/station-road/
+/portfolio-1/project-two-ky966-wxfzk-69cmz-kbap4-yl9a2-y6ktc-565fx-aeyl3-dwxbg-c2cy3-sc973 /projects/lower-green/
+/portfolio-1/project-two-ky966-wxfzk-69cmz-kbap4-yl9a2-y6ktc-565fx-aeyl3-dwxbg-c2cy3-syggz /projects/glebe/
+/portfolio-1/project-two-ky966-wxfzk-69cmz-kbap4-yl9a2-y6ktc-565fx-aeyl3 /projects/kings-keep/
+/portfolio-1/project-two-ky966-wxfzk-69cmz-kbap4-yl9a2-y6ktc-565fx /projects/twynersh/
+/portfolio-1/project-two-ky966-wxfzk-69cmz-kbap4-yl9a2-y6ktc /projects/riversdale/
