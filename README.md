@@ -1,18 +1,18 @@
 # Your website, www.migworx.co.uk
 
-Everything on your website is in this folder. When something here changes, the website changes by itself about two minutes later.
+Everything on your website is in this folder. When something here changes, the website changes by itself within a minute.
 
 ## Change something
-1. Open ChatGPT and start a new chat. Choose **Work in**, then **Cloud**, then **migworx-website**. (In the ChatGPT app: **Codex**, then **Cloud**, then **migworx-website**.)
+1. Open chatgpt.com/codex/cloud. Tap the name just above the message box, then **Cloud**, then **migworx-website**. (In the ChatGPT app: **Codex**, then **Cloud**, then **migworx-website**.)
 2. Say what you want, the way you would text a mate:
    - "My number has changed to 07700 900123."
    - "Take York off the website."
    - "Put Surrey Row on the front page instead of Riversdale."
 3. ChatGPT makes the change and opens a **pull request** (if it asks first, say yes). That is a change waiting for your OK. Open it and tap the **preview** link to see the site with the change made.
-4. Happy? Tap **Merge pull request**, then **Confirm merge**. It is live about two minutes later. Not happy? Tell ChatGPT what to fix.
+4. Happy? Tap **Merge pull request**, then **Confirm merge**. It is live within a minute. Not happy? Tell ChatGPT what to fix.
 
 ## Add a finished job
-1. Open the **new-photos** folder here. Press **Add file**, then **Upload files**, pick your photos (up to 100 at a time), and press the green **Commit changes** button.
+1. Open the **new-photos** folder here. Press **Add file**, then **Upload files**, pick your photos (up to 100 at a time), and press the green **Commit changes** button. Photos added to the ChatGPT chat itself do not reach the website.
 2. Tell ChatGPT, for example: "I've put photos in new-photos from a job in Weybridge, the kitchen and the bathroom. Call it Weybridge. Some are from before we started."
 
 Where a photo was taken is removed before it goes on the website.

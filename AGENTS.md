@@ -29,7 +29,7 @@ Words you can read on a page are in `content/` exactly as they appear, so search
 2. Run `python3 build.py`. It must end with **READY**. If it says NOT READY, fix what it lists and run it again. Never weaken a check to get past it.
 3. Look at every page you changed if you have a browser: `python3 -m http.server 8000 -d dist`, then at 1440 and at 390 pixels wide. Nothing cut off, stretched, empty or overlapping.
 4. Open a pull request into `main`: a finished one, not a draft, because he cannot merge a draft. Give him its link. Miguel reads it, so write it for him: a plain title ("New phone number") and what changed, with no file names. Cloudflare then adds a link to a preview of the whole site.
-5. Tell Miguel what changed and what to do: open the preview link, and if he is happy, press Merge. It is live about two minutes later.
+5. Tell Miguel what changed and what to do: open the preview link, and if he is happy, press Merge. It is live within a minute.
 
 Leave `dist/` out of the pull request: it is made fresh each time. The note about photos that are "ready but on no page" is normal: those are spares. If the year in `small_print` is out of date, correct it along with the change.
 
