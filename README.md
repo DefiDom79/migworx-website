@@ -3,7 +3,7 @@
 Everything on your website is in this folder. When something here changes, the website changes by itself about two minutes later.
 
 ## Change something
-1. Open ChatGPT and start a new chat. Choose **Work in**, then **Cloud**, then **migworx-website**. (In the phone app, open **Codex**.)
+1. Open ChatGPT and start a new chat. Choose **Work in**, then **Cloud**, then **migworx-website**. (In the ChatGPT app: **Codex**, then **Cloud**, then **migworx-website**.)
 2. Say what you want, the way you would text a mate:
    - "My number has changed to 07700 900123."
    - "Take York off the website."
